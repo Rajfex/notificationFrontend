@@ -1,0 +1,8 @@
+<section>
+  <h2>Send notification</h2>
+
+  <form (submit)="onSubmit($event)">
+    <input type="text" placeholder="Message" [formControl]="messageControl" aria-label="Notification message"/>
+    <button type="submit">Send</button>
+  </form>
+</section>
